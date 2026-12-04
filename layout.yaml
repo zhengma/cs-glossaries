@@ -5,7 +5,7 @@ header-includes: |
   \usepackage{fancyhdr}
   \fancyhf{}
   \lhead{\textnormal{\kaishu\leftmark}}
-  \rhead{\heiti 马正\quad 渊学通广州}
+  \rhead{\heiti 马正\quad A+尖子生}
   \cfoot{--\ \thepage\ --}
   \pagestyle{fancy}
 ---
